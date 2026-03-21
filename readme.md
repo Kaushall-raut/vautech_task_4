@@ -11,11 +11,10 @@ The goal of this project is to design, train, and evaluate machine learning mode
 ---
 
 ## 🖼️ Project Screenshots
+### 🔹 Data Visualization
 
-### 🔹 Model Workflow
 ![Workflow](images/image.png)
 
-### 🔹 Data Visualization
 ![Visualization](images/Visualization.png)
 
 ### 🔹 Model Performance (Confusion Matrix / Graphs)
