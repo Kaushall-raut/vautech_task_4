@@ -1,4 +1,5 @@
-# 📊 Supervised Machine Learning Model Development (Internship Project)
+# 📊 Supervised Machine Learning Model Development (VauTech Internship Project)
+## intern id - VT26ML001
 
 ## 🏢 Internship Project
 This project was developed as part of my internship to gain hands-on experience in building and evaluating **Supervised Machine Learning models**.
